@@ -2,9 +2,9 @@ package main
 
 import (
 	"fmt"
-	"github.com/asdfwa1/wbl4/task1-func_or_channel/or"
-
 	"time"
+
+	"github.com/asdfwa1/wbl4/task1-func_or_channel/or"
 )
 
 func main() {
