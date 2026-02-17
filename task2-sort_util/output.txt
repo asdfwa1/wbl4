@@ -1,0 +1,3 @@
+u,get,less
+car,house,number
+age,home,class
